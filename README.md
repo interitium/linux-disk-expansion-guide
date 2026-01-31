@@ -1,7 +1,7 @@
 # Linux Disk Expansion Guide (LVM)
 
 A comprehensive guide for expanding Linux disk space after increasing virtual disk size, specifically for LVM-based systems.
-📋## Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [Prerequisites](#prerequisites)
